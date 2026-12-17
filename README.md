@@ -1,11 +1,11 @@
-# Morph website
+# Skeleton website
 
-Static site for morph.kaizosha.org. There is no build: a push to `main`
+Static site for skeleton.kaizosha.org. There is no build: a push to `main`
 publishes the repository root.
 
 ```sh
 python3 tools/dev-server.py 5173                # preview at http://127.0.0.1:5173
-node ../kaizosha-web/tools/site.mjs fix morph   # sync shared files, stamp asset hashes, check
+node ../kaizosha-web/tools/site.mjs fix skeleton   # sync shared files, stamp asset hashes, check
 ```
 
 Files listed as shared in `kaizosha-web/tools/site.mjs` are copies. Edit them

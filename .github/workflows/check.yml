@@ -8,11 +8,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { path: morph-web }
+        with: { path: skeleton-web }
       - uses: actions/checkout@v4
         with: { repository: Kaizosha/kaizosha, path: kaizosha-web }
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - name: Site contract
         working-directory: kaizosha-web
-        run: node tools/site.mjs check morph
+        run: node tools/site.mjs check skeleton

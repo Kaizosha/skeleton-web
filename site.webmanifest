@@ -1,7 +1,7 @@
 {
-  "name": "Morph by Kaizōsha",
-  "short_name": "Morph",
-  "description": "Previewable, reversible webpage edits in Safari on iPhone and iPad.",
+  "name": "Skeleton by Kaizōsha",
+  "short_name": "Skeleton",
+  "description": "Live text, translation and pronunciation as you speak, on iPhone and iPad.",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
